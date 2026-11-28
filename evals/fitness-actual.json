@@ -128,17 +128,17 @@
   {
    "tarea": "23-bigcodebench-777",
    "detalle": "on/3.12.16/x64/lib/python3.12/unittest/mock.py\", line 960, in assert_called_once_with\n    raise AssertionError(msg)\nAssertionError: Expected 'ZipFile' to be called once. Called 0 times.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nFAILED (failures=4)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2048 caracteres)\n[tool call inválido del modelo; corrigiendo... (Error code: 400 - Tool call validation failed: tool call validation failed: attempted to call tool 'comentary' w\n→ escribir: solucion.py\n← OK: escrito solucion.py (1644 caracteres)\n[tool call inválido del modelo; corrigiendo... (Error code: 400 - Failed to parse tool call arguments as JSON)]\n→ leer: solucion.py\n← 1\timport re (+19 líneas)"
+   "traza": "→ leer: solucion.py\n← 1\timport re (+70 líneas)\n→ editar: solucion.py\n← OK: editado solucion.py\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-4z1un50z && python3 - <<'PY'\n← [código de salida: 1] (+5 líneas)\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-4z1un50z && python3 - <<'PY'\n← [código de salida: 0] (+6 líneas)\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-4z1un50z && python3 - <<'PY'\n← [código de salida: 0] (+2 líneas)\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-4z1un50z && python3 - <<'PY'\n← [código de salida: 0] (+6 líneas)\n→ leer: solucion.py\n← 1\timport re (+58 líneas)"
   },
   {
    "tarea": "25-bigcodebench-310",
-   "detalle": "4] != [51.02, 174.0168, 88.3356]\n\nFirst differing element 1:\n174.02\n174.0168\n\n- [51.02, 174.02, 88.34]\n?              ^      ^\n\n+ [51.02, 174.0168, 88.3356]\n?              ^^^      ^^^\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nFAILED (failures=1)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1890 caracteres)\n→ leer: solucion.py\n← 1\timport os (+61 líneas)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-tbylyjan && python3 -c \"\n← [código de salida: 0] (+6 líneas)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-tbylyjan && python3 -c \"\n← [código de salida: 0] (+2 líneas)"
+   "detalle": "3, 87.58] != [53.52, 174.633, 87.575]\n\nFirst differing element 1:\n174.63\n174.633\n\n- [53.52, 174.63, 87.58]\n?                     ^\n\n+ [53.52, 174.633, 87.575]\n?               +      ^^\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nFAILED (failures=1)",
+   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2504 caracteres)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-82pek42e && python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-82pek42e && python3 -c \"\n← [código de salida: 0] (+7 líneas)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-82pek42e && rm -f test_output.csv\n← [código de salida: 0] (+1 líneas)"
   },
   {
    "tarea": "29-config-con-herencia",
-   "detalle": "[timeout del agente]",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1008 caracteres)\n→ leer: solucion.py\n← 1\timport re (+30 líneas)\n→ leer: solucion.py\n← (archivo vacío o rango sin líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (4848 caracteres)\n→ ejecutar: python3 /tmp/verbo-eval-29-config-con-herencia-dnlhlvcf/solucion.py\n← [código de salida: 1] (+13 líneas)\n→ editar: solucion.py\n← ERROR: esta edición rompería la sintaxis de Python (línea 88: expected an indented block after function definition on line 87). NO se aplicó. Revisá c\n→ leer: solucion.py\n← 80\t        return result (+60 líneas)"
+   "detalle": "[s]\\n\", {\"s\": {}}, \"2: sección vacía\")\n  File \"/home/runner/work/verbo/verbo/evals/tareas/29-config-con-herencia/verificar.py\", line 9, in igual\n    assert obtenido == esperado, f\"{regla}: {obtenido!r} != {esperado!r}\"\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: 2: sección vacía: {} != {'s': {}}",
+   "traza": "→ leer: solucion.py\n← 1\timport re (+59 líneas)\n→ editar: solucion.py\n← OK: editado solucion.py\n→ ejecutar: python solucion.py\n← [código de salida: 0] (+22 líneas)\n→ leer: solucion.py\n← 1\timport re (+99 líneas)\n→ leer: solucion.py\n← 100\t                visitando.remove(ref) (+80 líneas)\n→ leer: solucion.py\n← 180\t    r = leer_config(texto) (+120 líneas)\n→ leer: solucion.py\n← 300\t    # Test 17: secciones repetidas suman claves (+45 líneas)"
   }
  ],
  "medido": "2026-10-30",

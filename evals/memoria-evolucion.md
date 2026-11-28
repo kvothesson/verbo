@@ -1525,3 +1525,31 @@ index bf9514a..b738c96 100644
 
 ## 2026-11-28 · SIN MUTACIÓN
 - **Intento:** sin explicación del mutador
+
+## 2026-11-28 · DESCARTADA EN EL FILTRO
+- **Intento:** La función `truncar` ahora preserva tanto el inicio como el final del texto cuando supera el límite, [ganó 0 pares y perdió 0]
+- **Zonas:** truncar
+- **Medición:** aciertos 4/7 → 4/7 · tokens 271445 → 369840
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -215,7 +215,18 @@
+ 
+ def truncar(texto, limite=MAX_SALIDA_HERRAMIENTA):
++    """Return a truncated string preserving start and end if it exceeds the limit.
++    This keeps the beginning and the end of the output, which is useful when the
++    JSON payload is at the start and the model output is long.
++    """
+     if len(texto) <= limite:
+         return texto
+-    return texto[:limite] + f"\n[... truncado: {len(texto) - limite} caracteres más]"
++    ellipsis = f"\n[... truncado: {len(texto) - limite} caracteres más ...]"
++    # Reserve space for ellipsis
++    remaining = limite - len(ellipsis)
++    if remaining <= 0:
++        return ellipsis[:limite]
++    half = remaining // 2
++    return texto[:half] + ellipsis + texto[-half:]
++
+```
