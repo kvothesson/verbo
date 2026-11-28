@@ -1505,3 +1505,20 @@ index bf9514a..b738c96 100644
 
 ## 2026-11-27 · SIN MUTACIÓN (timeout del mutador)
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-11-28 · DESCARTADA EN EL FILTRO
+- **Intento:** Se aumentó `MAX_SALIDA_HERRAMIENTA` a 20000 para que la función `truncar` no corte la salida JSON de [ganó 0 pares y perdió 1]
+- **Zonas:** MAX_SALIDA_HERRAMIENTA
+- **Medición:** aciertos 4/7 → 3/7 · tokens 96898 → 58129
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -146,5 +146,5 @@
+ # <<< GENOMA
+ 
+-MAX_SALIDA_HERRAMIENTA = GENOMA["max_salida_herramienta"]
++MAX_SALIDA_HERRAMIENTA = 20000  # increased to avoid truncating tool call JSON
+ MAX_CONTEXTO_CHARS = GENOMA["max_contexto_chars"]
+ MAX_TURNOS = GENOMA["max_turnos"]
+```
