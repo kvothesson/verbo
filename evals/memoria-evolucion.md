@@ -1522,3 +1522,6 @@ index bf9514a..b738c96 100644
  MAX_CONTEXTO_CHARS = GENOMA["max_contexto_chars"]
  MAX_TURNOS = GENOMA["max_turnos"]
 ```
+
+## 2026-11-28 · SIN MUTACIÓN
+- **Intento:** sin explicación del mutador
