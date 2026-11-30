@@ -1553,3 +1553,20 @@ index bf9514a..b738c96 100644
 +    return texto[:half] + ellipsis + texto[-half:]
 +
 ```
+
+## 2026-11-30 · SIN CUPO PARA MEDIR
+- **Intento:** Se aumentó `MAX_SALIDA_HERRAMIENTA` a 1 000 000 (desactivando efectivamente la truncación) para evit [suite: 65% de pares válidos]
+- **Zonas:** MAX_SALIDA_HERRAMIENTA
+- **Medición:** aciertos 15/17 → 12/17 · tokens 343280 → 212330
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -146,5 +146,5 @@
+ # <<< GENOMA
+ 
+-MAX_SALIDA_HERRAMIENTA = GENOMA["max_salida_herramienta"]
++MAX_SALIDA_HERRAMIENTA = 1_000_000  # effectively disable truncation
+ MAX_CONTEXTO_CHARS = GENOMA["max_contexto_chars"]
+ MAX_TURNOS = GENOMA["max_turnos"]
+```
