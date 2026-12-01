@@ -1621,3 +1621,23 @@ index bf9514a..b738c96 100644
 +    mitad = espacio // 2
 +    return texto[:mitad] + marcador + texto[-mitad:]
 ```
+
+## 2026-12-01 · SIN CUPO PARA MEDIR
+- **Intento:** [groq/openai/gpt-oss-20b rechazó la llamada (413); probando el siguiente] [filtro: 57% de pares válidos]
+- **Zonas:** GENOMA:max_turnos, GENOMA:reglas, GENOMA:temperatura
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -128,4 +128,5 @@
+         "Tras renombrar algo o cambiar una interfaz, usá 'buscar' para encontrar todas las referencias restantes antes de dar por terminado.",
+         "Al reemplazar un bloque de código, incluí en 'buscar' el bloque viejo COMPLETO: si solo insertás la versión nueva, la vieja queda como código muerto.",
++        "Si una herramienta falla con el mismo error dos veces, NO la vuelvas a llamar igual: leé el error, cambiá los parámetros o probá otra herramienta.",
+     ],
+     "herramientas": {
+@@ -136,8 +137,8 @@
+         "buscar": "Busca texto literal en los archivos de un directorio (recursivo) y devuelve coincidencias como archivo:línea. Útil para encontrar referencias antes de editar o renombrar.",
+     },
+-    "max_turnos": 20,                  # iteraciones del loop agéntico por pedido
++    "max_turnos": 30,                  # iteracio
+```
