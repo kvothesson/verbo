@@ -1601,3 +1601,23 @@ index bf9514a..b738c96 100644
 +    return texto[:mitad] + marcador + texto[-mitad:]
 +
 ```
+
+## 2026-12-01 · DESCARTADA EN EL FILTRO
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [ganó 0 pares y perdió 0]
+- **Zonas:** truncar
+- **Medición:** aciertos 4/7 → 4/7 · tokens 133403 → 130695
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -217,5 +217,10 @@
+     if len(texto) <= limite:
+         return texto
+-    return texto[:limite] + f"\n[... truncado: {len(texto) - limite} caracteres más]"
++    marcador = f"\n[... truncado: {len(texto) - limite} caracteres más ...]"
++    espacio = limite - len(marcador)
++    if espacio <= 0:
++        return marcador[:limite]
++    mitad = espacio // 2
++    return texto[:mitad] + marcador + texto[-mitad:]
+```
