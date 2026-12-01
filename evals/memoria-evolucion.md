@@ -1574,3 +1574,30 @@ index bf9514a..b738c96 100644
 ## 2026-12-01 · REPETIDA
 - **Intento:** Eliminé el mensaje asistente con la tool call inválida antes de reintentar, para que el modelo no re [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-01 · DESCARTADA EN EL FILTRO
+- **Intento:** Se mejoró la función `truncar` para que, cuando el texto supera el límite, conserve tanto el inicio  [ganó 0 pares y perdió 0]
+- **Zonas:** truncar
+- **Medición:** aciertos 4/7 → 4/7 · tokens 125182 → 99515
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -215,7 +215,17 @@
+ 
+ def truncar(texto, limite=MAX_SALIDA_HERRAMIENTA):
++    """Trunca el texto manteniendo el inicio y el final cuando supera el límite.
++    Se inserta un marcador indicando cuántos caracteres fueron omitidos.
++    """
+     if len(texto) <= limite:
+         return texto
+-    return texto[:limite] + f"\n[... truncado: {len(texto) - limite} caracteres más]"
++    # Reservar espacio para el marcador
++    marcador = f"\n[... truncado: {len(texto) - limite} caracteres más ...]"
++    espacio = limite - len(marcador)
++    if espacio <= 0:
++        return marcador[:limite]
++    mitad = espacio // 2
++    return texto[:mitad] + marcador + texto[-mitad:]
++
+```
