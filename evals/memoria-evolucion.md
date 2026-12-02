@@ -1665,3 +1665,7 @@ index bf9514a..b738c96 100644
 +          "Ejecutá los tests reales del enunciado (no solo el script) para confirmar que todo funciona."
      )
 ```
+
+## 2026-12-02 · REPETIDA
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
