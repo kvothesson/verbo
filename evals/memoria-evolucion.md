@@ -1641,3 +1641,6 @@ index bf9514a..b738c96 100644
 -    "max_turnos": 20,                  # iteraciones del loop agéntico por pedido
 +    "max_turnos": 30,                  # iteracio
 ```
+
+## 2026-12-02 · SIN MUTACIÓN
+- **Intento:** (sin respuesta)
