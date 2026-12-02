@@ -127,15 +127,15 @@
  "fallas_recientes": [
   {
    "tarea": "23-bigcodebench-777",
-   "detalle": "3-bigcodebench-777-f_05pj95/solucion.py\", line 32, in task_func\n    raise FileNotFoundError(f\"Directory not found: {directory}\")\nFileNotFoundError: Directory not found: /fake/test_zip_dir\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nFAILED (errors=5)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2022 caracteres)\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-f_05pj95 && python3 -c \"\n← [código de salida: 0] (+5 líneas)\n→ ejecutar: cd /tmp/verbo-eval-23-bigcodebench-777-f_05pj95 && python3 -c \"\n← [código de salida: 0] (+7 líneas)"
+   "detalle": "3-bigcodebench-777-t2kf96v4/solucion.py\", line 31, in task_func\n    raise FileNotFoundError(f\"Directory not found: {directory}\")\nFileNotFoundError: Directory not found: /fake/test_zip_dir\n\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nFAILED (errors=5)",
+   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1927 caracteres)"
   },
   {
-   "tarea": "25-bigcodebench-310",
-   "detalle": "8, 85.98] != [52.64, 173.375, 85.977]\n\nFirst differing element 1:\n173.38\n173.375\n\n- [52.64, 173.38, 85.98]\n?              ^      ^\n\n+ [52.64, 173.375, 85.977]\n?              ^^      ^^\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.002s\n\nFAILED (failures=1)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1425 caracteres)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-wq5ae_q4 && python solucion.py\n← [código de salida: 0] (+1 líneas)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-wq5ae_q4 && python -c \"from solucion import task_func; print(task_func('test_output.csv'))\"\n← [código de salida: 0] (+1 líneas)\n→ leer: /tmp/verbo-eval-25-bigcodebench-310-wq5ae_q4/test_output.csv\n← 1\tName,Age,Height,Weight (+101 líneas)\n→ ejecutar: rm /tmp/verbo-eval-25-bigcodebench-310-wq5ae_q4/test_output.csv\n← [código de salida: 0] (+1 líneas)"
+   "tarea": "29-config-con-herencia",
+   "detalle": "[timeout del agente]",
+   "traza": "→ ejecutar: cat > /tmp/verbo-eval-29-config-con-herencia-55eovfe1/solucion.py << 'PYEOF'\n← [código de salida: 0] (+1 líneas)\n→ leer: /tmp/verbo-eval-29-config-con-herencia-55eovfe1/solucion.py\n← 1\timport re (+32 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 << 'PYEOF'\n← [código de salida: 1] (+4 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)"
   }
  ],
  "medido": "2026-10-30",
- "fallas_recientes_medidas": "2026-12-01"
+ "fallas_recientes_medidas": "2026-12-02"
 }

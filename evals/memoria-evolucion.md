@@ -1647,3 +1647,21 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-02 · SIN MUTACIÓN
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-12-02 · DESCARTADA EN EL FILTRO
+- **Intento:** Agregué una instrucción explícita en el prompt de sistema para que el agente verifique el resultado  [ganó 0 pares y perdió 2]
+- **Zonas:** prompt_sistema
+- **Medición:** aciertos 5/7 → 3/7 · tokens 35024 → 102677
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -211,4 +211,8 @@
+         "Reglas:\n"
+         + "\n".join(f"{i}. {regla}" for i, regla in enumerate(GENOMA["reglas"], 1))
++        + "\n\nIMPORTANTE: Tras ejecutar un comando, VERIFICÁ el resultado. "
++          "Si el código de salida no es 0 o la salida muestra errores, NO des la tarea por terminada: "
++          "leé el error, corregí el código y reintentá. "
++          "Ejecutá los tests reales del enunciado (no solo el script) para confirmar que todo funciona."
+     )
+```
