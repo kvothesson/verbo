@@ -1673,3 +1673,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-03 · REPETIDA
 - **Intento:** (sin respuesta) [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-03 · SIN MUTACIÓN (timeout del mutador)
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
