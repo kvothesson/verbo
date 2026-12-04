@@ -1705,3 +1705,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-04 · REPETIDA
 - **Intento:** La edición está completa. El cambio agrega detección de loops en la función `turno`: mantiene un con [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-04 · SIN MUTACIÓN
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
