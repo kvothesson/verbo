@@ -1676,3 +1676,28 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-03 · SIN MUTACIÓN (timeout del mutador)
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-12-04 · DESCARTADA EN EL FILTRO
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [ganó 0 pares y perdió 0]
+- **Zonas:** llamar_con_reintentos, módulo
+- **Medición:** aciertos 4/7 → 4/7 · tokens 63825 → 71641
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -435,5 +435,7 @@
+     ciegas y —clave para la calidad— el modelo más capaz recupera la prioridad
+     apenas su cupo se renueva, en vez de quedar degradado el resto de la sesión."""
+-    while True:
++    max_intentos = MAX_TURNOS * 2  # límite global de ciclos por llamada
++    intentos = 0
++    while intentos < max_intentos:
+         ahora = time.time()
+         for modelo_completo in estado["modelos"]:
+@@ -500,4 +502,7 @@
+         print(f"  [toda la cadena enfriándose; esperando {espera:.0f}s al primer cupo]")
+         time.sleep(espera)
++        intentos += 1
++    raise SystemExit("ERROR: se agotaron los reintentos en llamar_con_reintentos "
++                     "(todos los modelos en enfriamiento o errores persistentes).")
+```
