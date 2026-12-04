@@ -1701,3 +1701,7 @@ index bf9514a..b738c96 100644
 +    raise SystemExit("ERROR: se agotaron los reintentos en llamar_con_reintentos "
 +                     "(todos los modelos en enfriamiento o errores persistentes).")
 ```
+
+## 2026-12-04 · REPETIDA
+- **Intento:** La edición está completa. El cambio agrega detección de loops en la función `turno`: mantiene un con [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
