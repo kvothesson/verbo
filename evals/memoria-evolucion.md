@@ -1736,3 +1736,6 @@ index bf9514a..b738c96 100644
 -                    temperature=GENOMA["temperatura"])
 -              
 ```
+
+## 2026-12-05 · SIN MUTACIÓN (timeout del mutador)
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
