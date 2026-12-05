@@ -1708,3 +1708,31 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-04 · SIN MUTACIÓN
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-12-05 · SIN CUPO PARA MEDIR
+- **Intento:** Ahora elimino el manejo duplicado de tool calls inválidos en `turno()`: [suite: 31% de pares válidos]
+- **Zonas:** llamar_con_reintentos, turno
+- **Medición:** aciertos 2/4 → 2/4 · tokens 39725 → 72210
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -434,5 +434,7 @@
+     agotado (usando el tiempo que informa el propio error), así no se duerme a
+     ciegas y —clave para la calidad— el modelo más capaz recupera la prioridad
+-    apenas su cupo se renueva, en vez de quedar degradado el resto de la sesión."""
++    apenas su cupo se renueva, en vez de quedar degradado el resto de la sesión.
++    También reintenta tool calls inválidos del mismo modelo (máx 3 veces) sin
++    consumir turnos del loop agéntico."""
+     while True:
+         ahora = time.time()
+@@ -445,44 +447,63 @@
+                 continue
+             client, modelo = par
+-            try:
+-                respuesta = client.chat.completions.create(
+-                    model=modelo, messages=mensajes,
+-                    tools=estado.get("herramientas", HERRAMIENTAS),
+-                    temperature=GENOMA["temperatura"])
+-              
+```
