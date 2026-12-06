@@ -1773,3 +1773,6 @@ index bf9514a..b738c96 100644
      ciegas y —clave para la calidad— el modelo más capaz recupera la prioridad
 -    apenas su cupo se renueva, en vez de quedar
 ```
+
+## 2026-12-06 · SIN MUTACIÓN
+- **Intento:** (sin respuesta)
