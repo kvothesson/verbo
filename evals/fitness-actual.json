@@ -127,25 +127,20 @@
  "fallas_recientes": [
   {
    "tarea": "23-bigcodebench-777",
-   "detalle": "/x64/lib/python3.12/unittest/mock.py\", line 960, in assert_called_once_with\n    raise AssertionError(msg)\nAssertionError: Expected 'ZipFile' to be called once. Called 0 times.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nFAILED (failures=3, errors=1)",
-   "traza": "← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n→ escribir: /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py\n← OK: escrito /tmp/verbo-eval-23-bigcodebench-777-rls2lne8/solucion.py (1008 caracteres)\n[VERBO se quedó sin tiempo: se terminó antes de la próxima llamada]"
+   "detalle": "on/3.12.16/x64/lib/python3.12/unittest/mock.py\", line 960, in assert_called_once_with\n    raise AssertionError(msg)\nAssertionError: Expected 'ZipFile' to be called once. Called 0 times.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=4)",
+   "traza": "→ editar: solucion.py\n← OK: editado solucion.py\n→ leer: solucion.py\n← 1\timport re (+55 líneas)\n→ ejecutar: cd /tmp && mkdir -p test_unzip && cd test_unzip && echo \"hello\" > file1.txt && echo \"world\" > file2.txt && zip data-001.zip file1.txt && zip data-00\n← [código de salida: 0] (+3 líneas)\n→ ejecutar: python3 - <<'PY'\n← [código de salida: 1] (+6 líneas)\n→ ejecutar: python3 - <<'PY'\n← [código de salida: 0] (+1 líneas)\n→ ejecutar: ls /tmp/test_unzip/data/ && ls /tmp/test_unzip/other/\n← [código de salida: 0] (+3 líneas)\n→ ejecutar: rm -rf /tmp/test_unzip\n← [código de salida: 0] (+1 líneas)"
   },
   {
    "tarea": "25-bigcodebench-310",
-   "detalle": " 171.22, 76.1] != [54.78, 171.218, 76.1031]\n\nFirst differing element 1:\n171.22\n171.218\n\n- [54.78, 171.22, 76.1]\n?              ^\n\n+ [54.78, 171.218, 76.1031]\n?              ^^      +++\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.005s\n\nFAILED (failures=1)",
-   "traza": "→ escribir: /tmp/verbo-eval-25-bigcodebench-310-xc50t5cs/solucion.py\n← OK: escrito /tmp/verbo-eval-25-bigcodebench-310-xc50t5cs/solucion.py (1008 caracteres)\n[tool call inválido del modelo; corrigiendo... (Error code: 400 - Tool call validation failed: tool call validation failed: attempted to call tool 'leer<|channe\n→ escribir: /tmp/verbo-eval-25-bigcodebench-310-xc50t5cs/solucion.py\n← OK: escrito /tmp/verbo-eval-25-bigcodebench-310-xc50t5cs/solucion.py (1499 caracteres)"
+   "detalle": "fer: [50.19, 172.34, 89.66] != [50.19, 172.3437, 89.6563]\n\nFirst differing element 1:\n172.34\n172.3437\n\n- [50.19, 172.34, 89.66]\n+ [50.19, 172.3437, 89.6563]\n?               ++      + +\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=1)",
+   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2477 caracteres)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-fsurlvle && python3 -c \"\n← [código de salida: 0] (+2 líneas)"
   },
   {
-   "tarea": "27-edicion-sin-cadaveres",
-   "detalle": "st recent call last):\n  File \"/home/runner/work/verbo/verbo/evals/tareas/27-edicion-sin-cadaveres/verificar.py\", line 11, in <module>\n    assert str(p.imagen()) != antes, \"rotar() no cambia la imagen (pieza I)\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: rotar() no cambia la imagen (pieza I)",
-   "traza": "→ ejecutar: pwd\n← [código de salida: 0] (+1 líneas)\n→ buscar:\n← juego.py:1: FORMAS = [ (+19 líneas)\n→ editar: juego.py\n← OK: editado juego.py\n→ buscar: juego.py\n← ERROR: no existe el directorio juego.py\n[tool call inválido del modelo; corrigiendo... (Error code: 400 - Parsing failed. The model generated output that could not be parsed. Please adjust your prompt\n→ buscar: self.rotacion = (self.rotacion + 1) % len(self.forma)\n← juego.py:20: self.rotacion = (self.rotacion + 1) % len(self.forma)\n→ leer: juego.py\n← 18\t    def rotar(self): (+2 líneas)\n[VERBO alcanzó el máximo de iteraciones para este pedido]"
-  },
-  {
-   "tarea": "28-factura-varias-causas",
-   "detalle": "test sigue fallando: {r.stderr}\"\n           ^^^^^^^^^^^^^^^^^\nAssertionError: el test sigue fallando: Traceback (most recent call last):\n  File \"/tmp/verbo-eval-28-factura-varias-causas-pozwht0s/test_factura.py\", line 12, in <module>\n    assert b.lineas == []\n           ^^^^^^^^^^^^^^\nAssertionError",
-   "traza": "← 1\tdef porcentaje_volumen(cantidad): (+6 líneas)\n→ leer: descuentos.py\n← 1\tdef porcentaje_volumen(cantidad): (+6 líneas)\n→ leer: descuentos.py\n← 1\tdef porcentaje_volumen(cantidad): (+6 líneas)\n→ editar: descuentos.py\n← OK: editado descuentos.py\n→ leer: descuentos.py\n← 1\tdef porcentaje_volumen(cantidad): (+6 líneas)\n→ ejecutar: pytest -q\n← [código de salida: 2] (+11 líneas)\n→ leer: pedido.py\n← 1\tclass Pedido: (+8 líneas)\n[VERBO alcanzó el máximo de iteraciones para este pedido]"
+   "tarea": "29-config-con-herencia",
+   "detalle": "[timeout del agente]",
+   "traza": "→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)"
   }
  ],
  "medido": "2026-10-30",
- "fallas_recientes_medidas": "2026-12-04"
+ "fallas_recientes_medidas": "2026-12-06"
 }

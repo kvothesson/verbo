@@ -1746,3 +1746,30 @@ index bf9514a..b738c96 100644
 ## 2026-12-06 · REPETIDA
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-06 · DESCARTADA EN EL FILTRO
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [ganó 0 pares y perdió 0]
+- **Zonas:** ejecutar_herramienta, llamar_con_reintentos
+- **Medición:** aciertos 4/7 → 4/7 · tokens 84243 → 57198
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -336,8 +336,9 @@
+             ext = args.get("extension") or ""
+             base = Path(args.get("ruta") or ".")
+-            if not base.is_dir():
+-                return f"ERROR: no existe el directorio {base}"
++            if not base.exists():
++                return f"ERROR: no existe la ruta {base}"
++            archivos = [base] if base.is_file() else sorted(base.rglob("*"))
+             coincidencias = []
+-            for archivo in sorted(base.rglob("*")):
++            for archivo in archivos:
+                 if set(archivo.parts) & {".git", "__pycache__", "node_modules", ".venv", "venv"}:
+                     continue
+@@ -434,6 +435,12 @@
+     agotado (usando el tiempo que informa el propio error), así no se duerme a
+     ciegas y —clave para la calidad— el modelo más capaz recupera la prioridad
+-    apenas su cupo se renueva, en vez de quedar
+```
