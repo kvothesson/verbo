@@ -1791,3 +1791,7 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-08 · SIN MUTACIÓN
 - **Intento:** (sin respuesta)
+
+## 2026-12-08 · REPETIDA
+- **Intento:** Modifiqué la función `buscar` para aceptar rutas que sean archivos, no solo directorios, y evitar er [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
