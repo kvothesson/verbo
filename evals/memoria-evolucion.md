@@ -1795,3 +1795,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-08 · REPETIDA
 - **Intento:** Modifiqué la función `buscar` para aceptar rutas que sean archivos, no solo directorios, y evitar er [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-09 · REPETIDA
+- **Intento:** [groq/openai/gpt-oss-120b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (ejecutar_herramienta, módulo)]
+- **Zonas:** ejecutar_herramienta, módulo
