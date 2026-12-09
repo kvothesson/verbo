@@ -1799,3 +1799,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-09 · REPETIDA
 - **Intento:** [groq/openai/gpt-oss-120b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (ejecutar_herramienta, módulo)]
 - **Zonas:** ejecutar_herramienta, módulo
+
+## 2026-12-09 · SIN MUTACIÓN
+- **Intento:** (sin respuesta)
