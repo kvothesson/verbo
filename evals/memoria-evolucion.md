@@ -1808,3 +1808,7 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-10 · SIN MUTACIÓN
 - **Intento:** (sin respuesta)
+
+## 2026-12-10 · REPETIDA
+- **Intento:** La corrección está aplicada. El cambio permite que la herramienta `buscar` acepte tanto rutas de arc [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
