@@ -1816,3 +1816,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-10 · REPETIDA
 - **Intento:** sin explicación del mutador [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-10 · REPETIDA
+- **Intento:** El cambio ya está aplicado. La herramienta `buscar` ahora acepta tanto directorios como archivos ind [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
