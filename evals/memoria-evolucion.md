@@ -1828,3 +1828,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-11 · REPETIDA
 - **Intento:** Se mejoró la gestión de llamadas a herramientas no permitidas: ahora, además de devolver el error, s [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-11 · REPETIDA
+- **Intento:** La edición está aplicada y la sintaxis se ve correcta. El cambio permite que la herramienta `buscar` [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
