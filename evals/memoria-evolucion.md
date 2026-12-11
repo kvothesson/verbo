@@ -1820,3 +1820,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-10 · REPETIDA
 - **Intento:** El cambio ya está aplicado. La herramienta `buscar` ahora acepta tanto directorios como archivos ind [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-11 · REPETIDA
+- **Intento:** Se mejoró la herramienta **buscar**: ahora verifica la existencia de la ruta con `base.exists()`, ma [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
