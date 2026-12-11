@@ -1824,3 +1824,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-11 · REPETIDA
 - **Intento:** Se mejoró la herramienta **buscar**: ahora verifica la existencia de la ruta con `base.exists()`, ma [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-11 · REPETIDA
+- **Intento:** Se mejoró la gestión de llamadas a herramientas no permitidas: ahora, además de devolver el error, s [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
