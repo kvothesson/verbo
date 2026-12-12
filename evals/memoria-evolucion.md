@@ -1848,3 +1848,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-12 · REPETIDA
 - **Intento:** La mejora está lista. El cambio hace que la herramienta `escribir` detecte cuando el contenido a esc [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-12 · REPETIDA
+- **Intento:** La edición está aplicada. El cambio agrega detección de bucles de herramienta idéntica dentro de un  [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
