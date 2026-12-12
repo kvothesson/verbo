@@ -1836,3 +1836,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-11 · REPETIDA
 - **Intento:** (sin respuesta) [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-12 · REPETIDA
+- **Intento:** Se mejoró la herramienta **buscar** para que, cuando la ruta indicada sea un archivo, lo incluya dir [solo toca zonas ya agotadas (ejecutar_herramienta)]
+- **Zonas:** ejecutar_herramienta
