@@ -1856,3 +1856,29 @@ index bf9514a..b738c96 100644
 ## 2026-12-13 · REPETIDA
 - **Intento:** La herramienta `buscar` ahora acepta tanto directorios como archivos individuales. Antes fallaba con [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-13 · DESCARTADA EN EL FILTRO
+- **Intento:** Looking at the failures, the main issue is the agent getting stuck in loops (repeating the same tool [ganó 0 pares y perdió 2]
+- **Zonas:** main
+- **Medición:** aciertos 5/7 → 3/7 · tokens 56583 → 145022
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -683,4 +683,11 @@
+     modelo = par[1] if par else args.modelo
+     mensajes = [{"role": "system", "content": prompt_sistema()}]
++    # Anti-loop: recordatorio persistente para que el modelo no repita
++    # la misma herramienta con los mismos argumentos (causa típica de timeouts).
++    mensajes.append({"role": "system", "content":
++        "IMPORTANTE: No repitas la misma herramienta con los mismos argumentos. "
++        "Si ya escribiste un archivo, no lo vuelvas a escribir con el mismo contenido. "
++        "Si ya leíste un archivo, no lo vuelvas a leer salvo que necesites otro rango. "
++        "Si una herramienta falló, cambiá los argumentos antes de reintentar."})
+ 
+     print(f"VERBO · {partes[0]} · {modelo} · {os.getcwd()}")
+@@ -705,4 +712,11 @@
+ 
+     print("Modo interactivo. Escribí tu pedido ('salir' para terminar).\n")
++    # Anti-loop: record
+```

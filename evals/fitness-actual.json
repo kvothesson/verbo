@@ -127,20 +127,15 @@
  "fallas_recientes": [
   {
    "tarea": "23-bigcodebench-777",
-   "detalle": "on/3.12.16/x64/lib/python3.12/unittest/mock.py\", line 960, in assert_called_once_with\n    raise AssertionError(msg)\nAssertionError: Expected 'ZipFile' to be called once. Called 0 times.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=4)",
-   "traza": "→ editar: solucion.py\n← OK: editado solucion.py\n→ leer: solucion.py\n← 1\timport re (+55 líneas)\n→ ejecutar: cd /tmp && mkdir -p test_unzip && cd test_unzip && echo \"hello\" > file1.txt && echo \"world\" > file2.txt && zip data-001.zip file1.txt && zip data-00\n← [código de salida: 0] (+3 líneas)\n→ ejecutar: python3 - <<'PY'\n← [código de salida: 1] (+6 líneas)\n→ ejecutar: python3 - <<'PY'\n← [código de salida: 0] (+1 líneas)\n→ ejecutar: ls /tmp/test_unzip/data/ && ls /tmp/test_unzip/other/\n← [código de salida: 0] (+3 líneas)\n→ ejecutar: rm -rf /tmp/test_unzip\n← [código de salida: 0] (+1 líneas)"
-  },
-  {
-   "tarea": "25-bigcodebench-310",
-   "detalle": "fer: [50.19, 172.34, 89.66] != [50.19, 172.3437, 89.6563]\n\nFirst differing element 1:\n172.34\n172.3437\n\n- [50.19, 172.34, 89.66]\n+ [50.19, 172.3437, 89.6563]\n?               ++      + +\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=1)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2477 caracteres)\n→ ejecutar: cd /tmp/verbo-eval-25-bigcodebench-310-fsurlvle && python3 -c \"\n← [código de salida: 0] (+2 líneas)"
+   "detalle": "3-bigcodebench-777-j15ruq_z/solucion.py\", line 29, in task_func\n    raise FileNotFoundError(f\"Directory not found: {directory}\")\nFileNotFoundError: Directory not found: /fake/test_zip_dir\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nFAILED (errors=5)",
+   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1839 caracteres)"
   },
   {
    "tarea": "29-config-con-herencia",
    "detalle": "[timeout del agente]",
-   "traza": "→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (991 caracteres)\n→ leer: solucion.py\n← 1\timport re (+28 líneas)"
+   "traza": "→ leer: solucion.py\n← 1\timport re (+29 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 << 'PYEOF'\n← [código de salida: 1] (+4 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)"
   }
  ],
  "medido": "2026-10-30",
- "fallas_recientes_medidas": "2026-12-06"
+ "fallas_recientes_medidas": "2026-12-13"
 }
