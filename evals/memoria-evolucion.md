@@ -1882,3 +1882,7 @@ index bf9514a..b738c96 100644
      print("Modo interactivo. Escribí tu pedido ('salir' para terminar).\n")
 +    # Anti-loop: record
 ```
+
+## 2026-12-13 · REPETIDA
+- **Intento:** Analizando las fallas: el agente se queda en bucles repitiendo la misma herramienta con los mismos a [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
