@@ -1886,3 +1886,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-13 · REPETIDA
 - **Intento:** Analizando las fallas: el agente se queda en bucles repitiendo la misma herramienta con los mismos a [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-13 · REPETIDA
+- **Intento:** Esto ataca directamente la causa general de los timeouts observados: el modelo repitiendo la misma h [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
