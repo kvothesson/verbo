@@ -1929,3 +1929,6 @@ index bf9514a..b738c96 100644
 +            nombre, args = ultima
 +     
 ```
+
+## 2026-12-14 · SIN MUTACIÓN
+- **Intento:** sin explicación del mutador
