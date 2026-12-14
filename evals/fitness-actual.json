@@ -127,15 +127,15 @@
  "fallas_recientes": [
   {
    "tarea": "23-bigcodebench-777",
-   "detalle": "3-bigcodebench-777-j15ruq_z/solucion.py\", line 29, in task_func\n    raise FileNotFoundError(f\"Directory not found: {directory}\")\nFileNotFoundError: Directory not found: /fake/test_zip_dir\n\n----------------------------------------------------------------------\nRan 5 tests in 0.003s\n\nFAILED (errors=5)",
-   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (1839 caracteres)"
+   "detalle": "on/3.12.16/x64/lib/python3.12/unittest/mock.py\", line 960, in assert_called_once_with\n    raise AssertionError(msg)\nAssertionError: Expected 'ZipFile' to be called once. Called 0 times.\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=4)",
+   "traza": "→ escribir: solucion.py\n← OK: escrito solucion.py (2068 caracteres)"
   },
   {
    "tarea": "29-config-con-herencia",
-   "detalle": "[timeout del agente]",
-   "traza": "→ leer: solucion.py\n← 1\timport re (+29 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 << 'PYEOF'\n← [código de salida: 1] (+4 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)\n→ ejecutar: python3 -c \"\n← [código de salida: 2] (+1 líneas)"
+   "detalle": "eback (most recent call last):\n  File \"/home/runner/work/verbo/verbo/evals/tareas/29-config-con-herencia/verificar.py\", line 4, in <module>\n    from solucion import leer_config\nImportError: cannot import name 'leer_config' from 'solucion' (/tmp/verbo-eval-29-config-con-herencia-__4kjaeq/solucion.py)",
+   "traza": "← OK: escrito solucion.py (1008 caracteres)\n→ escribir: solucion.py\n← OK: escrito solucion.py (1007 caracteres)\n→ leer: solucion.py\n← 1\timport re (+33 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (1007 caracteres)\n→ leer: solucion.py\n← 1\timport re (+33 líneas)\n→ escribir: solucion.py\n← OK: escrito solucion.py (1007 caracteres)\n→ leer: solucion.py\n← 1\timport re (+33 líneas)\n[VERBO se quedó sin tiempo: se terminó antes de la próxima llamada]"
   }
  ],
  "medido": "2026-10-30",
- "fallas_recientes_medidas": "2026-12-13"
+ "fallas_recientes_medidas": "2026-12-14"
 }

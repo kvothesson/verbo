@@ -1898,3 +1898,34 @@ index bf9514a..b738c96 100644
 ## 2026-12-14 · REPETIDA
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-14 · DESCARTADA EN EL FILTRO
+- **Intento:** Ahora entiendo la estructura. El problema es que el modelo repite la misma llamada a herramienta (ej [ganó 0 pares y perdió 0]
+- **Zonas:** llamar_con_reintentos
+- **Medición:** aciertos 5/7 → 5/7 · tokens 89878 → 116274
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -429,4 +429,28 @@
+ 
+ 
++def _detectar_bucle(mensajes, max_repeticiones=2):
++    """Detecta si el modelo está repitiendo la misma tool call.
++    Devuelve una advertencia si hay repetición, o None."""
++    # Buscar tool_calls en mensajes de assistant recientes (últimos 6)
++    historial = []
++    for m in reversed(mensajes[-12:]):
++        if m.get("role") == "assistant" and m.get("tool_calls"):
++            for tc in m["tool_calls"]:
++                nombre = tc["function"]["name"]
++                args = tc["function"]["arguments"]
++                historial.append((nombre, args))
++    # Contar repeticiones consecutivas de la misma (nombre, args)
++    if len(historial) >= 2:
++        ultima = historial[0]
++        repeticiones = sum(1 for h in historial if h == ultima)
++        if repeticiones >= max_repeticiones:
++            nombre, args = ultima
++     
+```
