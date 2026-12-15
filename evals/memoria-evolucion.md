@@ -1936,3 +1936,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-15 · REPETIDA
 - **Intento:** La edición se aplicó correctamente. El código compila (verifiqué la sintaxis en la lectura). La mejo [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-15 · REPETIDA
+- **Intento:** **Mejora:** Anti-loop dinámico inyectado **justo antes** de cada llamada al modelo. Detecta si el as [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
