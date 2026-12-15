@@ -1944,3 +1944,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-15 · REPETIDA
 - **Intento:** [groq/openai/gpt-oss-20b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-15 · REPETIDA
+- **Intento:** **Mejora:** Anti-loop dinámico inyectado **justo antes** de ejecutar cada herramienta: si el modelo  [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
