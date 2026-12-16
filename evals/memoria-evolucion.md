@@ -1948,3 +1948,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-15 · REPETIDA
 - **Intento:** **Mejora:** Anti-loop dinámico inyectado **justo antes** de ejecutar cada herramienta: si el modelo  [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-16 · REPETIDA
+- **Intento:** El código se editó correctamente. La mejora agrega detección de bucles de tool calls idénticos en la [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
