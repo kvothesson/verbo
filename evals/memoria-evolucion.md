@@ -1996,3 +1996,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-16 · REPETIDA
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-16 · SIN MUTACIÓN (timeout del mutador)
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
