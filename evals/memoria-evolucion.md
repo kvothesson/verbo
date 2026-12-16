@@ -1956,3 +1956,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-16 · REPETIDA
 - **Intento:** La edición se aplicó correctamente. El cambio agrega detección de bucles en `turno()`: si el modelo  [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-16 · SIN MUTACIÓN
+- **Intento:** (sin respuesta)
