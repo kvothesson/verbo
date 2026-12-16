@@ -1966,3 +1966,29 @@ index bf9514a..b738c96 100644
 ## 2026-12-16 · REPETIDA
 - **Intento:** La edición está hecha. El cambio agrega detección de bucles en la función `turno`: antes de ejecutar [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-16 · REVERTIDA (rompe el contrato)
+- **Intento:** El cambio está hecho. Agregué detección de bucles en la función `turno`: mantiene una lista `recent_ [agrega '\brequests\b' (vigilado: tests, red, entorno o código dinámico)]
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -507,4 +507,80 @@
+ 
+ def turno(estado, mensajes, auto):
++    """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas, con detección de bucles de llamadas idénticas."""
++    cierre_pendiente = bool(GENOMA["cierre"])
++    recent_calls = []  # (nombre, args) de llamadas recientes para evitar bucles
++    for _ in range(MAX_TURNOS):
++        if LIMITE and time.time() > LIMITE:
++            raise TiempoAgotado("se terminó antes de la próxima llamada")
++        compactar(mensajes)
++        try:
++            respuesta = llamar_con_reintentos(estado, mensajes)
++        except BadRequestError as e:
++            # Algunos proveedores (Groq) devuelven 400 si el modelo alucina una
++            # herramienta inexistente o genera un tool call malformado;
++            # se lo devolvemos para que se corrija. El sleep evita ráfagas de
++            # 
+```
