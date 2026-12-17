@@ -1999,3 +1999,18 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-16 · SIN MUTACIÓN (timeout del mutador)
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-12-17 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: TypeError: 'NoneType' object is not subscriptable
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -509,4 +509,5 @@
+     """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas."""
+     cierre_pendiente = bool(GENOMA["cierre"])
++    llamadas_vistas = set()
+     for _ in range(MAX_TURNOS):
+         if LIMITE and time.time() > LIMITE:
+```
