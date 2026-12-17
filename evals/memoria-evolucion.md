@@ -2045,3 +2045,6 @@ index bf9514a..b738c96 100644
              detalle = args.get("comando") or args.get("ruta") or args.get("texto") or ""
              print(f"  → {tc.function.name}: {detalle}")
 ```
+
+## 2026-12-17 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: TypeError: 'NoneType' object is not subscriptable
