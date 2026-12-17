@@ -2017,3 +2017,31 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-17 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: TypeError: 'NoneType' object is not subscriptable
+
+## 2026-12-17 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: TypeError: 'NoneType' object is not subscriptable
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -554,4 +554,5 @@
+             } for tc in msg.tool_calls],
+         })
++        prev_call = None  # rastrea última llamada de herramienta
+         for tc in msg.tool_calls:
+             try:
+@@ -559,4 +560,12 @@
+             except json.JSONDecodeError:
+                 args = {}
++            cur_call = (tc.function.name, json.dumps(args, sort_keys=True))
++            if cur_call == prev_call:
++                print(f"  [detected repeated tool call {tc.function.name} with same args; aborting to avoid loop]")
++                # abort turn loop
++                return
++            prev_call = cur_call
++            # continuar con la ejecución normal
++
+             detalle = args.get("comando") or args.get("ruta") or args.get("texto") or ""
+             print(f"  → {tc.function.name}: {detalle}")
+```
