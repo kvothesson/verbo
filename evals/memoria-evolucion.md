@@ -2014,3 +2014,6 @@ index bf9514a..b738c96 100644
      for _ in range(MAX_TURNOS):
          if LIMITE and time.time() > LIMITE:
 ```
+
+## 2026-12-17 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: TypeError: 'NoneType' object is not subscriptable
