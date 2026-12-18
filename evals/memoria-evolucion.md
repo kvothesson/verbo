@@ -2058,3 +2058,30 @@ index bf9514a..b738c96 100644
 ## 2026-12-18 · REPETIDA
 - **Intento:** Entendido, usaré únicamente `leer`, `editar` y `buscar`. [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-18 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -555,6 +555,16 @@
+         })
+         for tc in msg.tool_calls:
++            # Anti-loop: detectar repetición del mismo tool call
++            nombre = tc.function.name
++            args_str = tc.function.arguments or "{}"
++            clave = (nombre, args_str)
++            ultimo = estado.get("ultimo_tool")
++            if ultimo == clave:
++                # Avisar al modelo y evitar repetir
++                mensajes.append({"role": "user", "content": "[sistema] No repitas la misma herramienta con los mismos argumentos."})
++                continue
++            estado["ultimo_tool"] = clave
+             try:
+-                args = json.loads(tc.function.arguments or "{}")
++                args = json.loads(args_str)
+             except json.JSONDecodeError:
+                 args = {}
+```
