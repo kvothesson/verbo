@@ -2054,3 +2054,7 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-18 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-18 · REPETIDA
+- **Intento:** Entendido, usaré únicamente `leer`, `editar` y `buscar`. [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
