@@ -2091,3 +2091,6 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-19 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-19 · SIN CUPO PARA MUTAR
+- **Intento:** exit 1: ERROR: todos los modelos de la cadena agotaron su límite de tasa y el próximo cupo tarda 216 min. Esperá o agregá otro proveedor con --fallback.
