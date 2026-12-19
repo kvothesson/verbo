@@ -2085,3 +2085,6 @@ index bf9514a..b738c96 100644
              except json.JSONDecodeError:
                  args = {}
 ```
+
+## 2026-12-19 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
