@@ -2115,3 +2115,6 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-20 · SIN MUTACIÓN
 - **Intento:** (sin respuesta)
+
+## 2026-12-20 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
