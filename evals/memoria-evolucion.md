@@ -2097,3 +2097,18 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-20 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-20 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -510,4 +510,5 @@
+     cierre_pendiente = bool(GENOMA["cierre"])
+     for _ in range(MAX_TURNOS):
++        ultima_llamada = None
+         if LIMITE and time.time() > LIMITE:
+             raise TiempoAgotado("se terminó antes de la próxima llamada")
+```
