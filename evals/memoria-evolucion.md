@@ -2112,3 +2112,6 @@ index bf9514a..b738c96 100644
          if LIMITE and time.time() > LIMITE:
              raise TiempoAgotado("se terminó antes de la próxima llamada")
 ```
+
+## 2026-12-20 · SIN MUTACIÓN
+- **Intento:** (sin respuesta)
