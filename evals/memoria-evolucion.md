@@ -2118,3 +2118,29 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-20 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-21 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -507,4 +507,74 @@
+ 
+ def turno(estado, mensajes, auto):
++    """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas, con detección de bucles de herramienta idéntica."""
++    cierre_pendiente = bool(GENOMA["cierre"])
++    prev_tool = None  # (nombre, args_json) de la última herramienta ejecutada
++    for _ in range(MAX_TURNOS):
++        if LIMITE and time.time() > LIMITE:
++            raise TiempoAgotado("se terminó antes de la próxima llamada")
++        compactar(mensajes)
++        try:
++            respuesta = llamar_con_reintentos(estado, mensajes)
++        except BadRequestError as e:
++            if "tool" in str(e).lower() or "failed_generation" in str(e):
++                motivo = str(e).replace("\n", " ")[:180]
++                print(f"  [tool call inválido del modelo; corrigiendo... ({motivo})]")
++                time.sleep
+```
