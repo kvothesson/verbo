@@ -2144,3 +2144,31 @@ index bf9514a..b738c96 100644
 +                print(f"  [tool call inválido del modelo; corrigiendo... ({motivo})]")
 +                time.sleep
 ```
+
+## 2026-12-21 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -555,8 +555,19 @@
+         })
+         for tc in msg.tool_calls:
++            # Detectar repetición del mismo tool call consecutivo
++            args = {}
+             try:
+                 args = json.loads(tc.function.arguments or "{}")
+             except json.JSONDecodeError:
+                 args = {}
++            ultimo = estado.get("ultimo_tool")
++            actual = (tc.function.name, json.dumps(args, sort_keys=True))
++            if ultimo == actual:
++                print(f"  [detected repeated tool call {tc.function.name} with same args, aborting loop]")
++                print("\n[VERBO abortado por bucle de herramienta]")
++                return
++            estado["ultimo_tool"] = actual
++            # Continuar con procesamiento normal
++            # (duplicate parsing removed)
+             detalle = args.get("comando") or args.get("ruta") 
+```
