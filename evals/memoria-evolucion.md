@@ -2175,3 +2175,29 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-21 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-21 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -509,4 +509,9 @@
+     """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas."""
+     cierre_pendiente = bool(GENOMA["cierre"])
++    # Guardar última llamada para evitar bucles consecutivos
++    if not hasattr(turno, "_ultima_llamada"):
++        turno._ultima_llamada = None
++    """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas."""
++    cierre_pendiente = bool(GENOMA["cierre"])
+     for _ in range(MAX_TURNOS):
+         if LIMITE and time.time() > LIMITE:
+@@ -555,4 +560,13 @@
+         })
+         for tc in msg.tool_calls:
++            # Detección anti‑bucle: si la herramienta se llama con los mismos argumentos consecutivamente, se omite
++            args_key = json.dumps(args, sort_keys=True) if 'args' in locals() else ''
++            current_call = (tc.function.name, args_key)
++            if getattr(tu
+```
