@@ -2201,3 +2201,7 @@ index bf9514a..b738c96 100644
 +            current_call = (tc.function.name, args_key)
 +            if getattr(tu
 ```
+
+## 2026-12-22 · REPETIDA
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
