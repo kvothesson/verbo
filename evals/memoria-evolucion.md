@@ -2209,3 +2209,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-22 · REPETIDA
 - **Intento:** Ahora entiendo el flujo. El problema es que el modelo repite la misma tool call con los mismos argum [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-22 · REPETIDA
+- **Intento:** **Resumen:** Agregué detección de bucles de tool calls idénticos en `turno()` — si el modelo repite  [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
