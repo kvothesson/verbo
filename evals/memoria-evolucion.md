@@ -2224,3 +2224,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-23 · REPETIDA
 - **Intento:** La mejora está lista. Agregué detección de bucles en `turno()`: si el modelo repite la misma herrami [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-23 · REPETIDA
+- **Intento:** Se añadió detección de llamadas repetidas a la misma herramienta con idénticos argumentos dentro de  [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
