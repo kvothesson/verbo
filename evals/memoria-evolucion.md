@@ -2220,3 +2220,7 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-23 · SIN MUTACIÓN
 - **Intento:** (sin respuesta)
+
+## 2026-12-23 · REPETIDA
+- **Intento:** La mejora está lista. Agregué detección de bucles en `turno()`: si el modelo repite la misma herrami [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
