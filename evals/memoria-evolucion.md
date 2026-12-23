@@ -2228,3 +2228,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-23 · REPETIDA
 - **Intento:** Se añadió detección de llamadas repetidas a la misma herramienta con idénticos argumentos dentro de  [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-23 · REPETIDA
+- **Intento:** La sintaxis se verifica en la evaluación automática. La mejora está completa: agregué detección de b [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
