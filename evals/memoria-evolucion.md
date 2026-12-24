@@ -2232,3 +2232,23 @@ index bf9514a..b738c96 100644
 ## 2026-12-23 · REPETIDA
 - **Intento:** La sintaxis se verifica en la evaluación automática. La mejora está completa: agregué detección de b [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-24 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -507,5 +507,9 @@
+ 
+ def turno(estado, mensajes, auto):
+-    """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas."""
++    """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas, con detección de bucles de llamadas idénticas."""
++    # historial de llamadas de herramienta recientes para evitar repeticiones infinitas
++    _ultimas_llamadas = []  # lista de tuplas (nombre, args_json)
++
++    
+     cierre_pendiente = bool(GENOMA["cierre"])
+     for _ in range(MAX_TURNOS):
+```
