@@ -2252,3 +2252,6 @@ index bf9514a..b738c96 100644
      cierre_pendiente = bool(GENOMA["cierre"])
      for _ in range(MAX_TURNOS):
 ```
+
+## 2026-12-24 · SIN CUPO PARA MUTAR
+- **Intento:** exit 1: ERROR: todos los modelos de la cadena agotaron su límite de tasa y el próximo cupo tarda 37 min. Esperá o agregá otro proveedor con --fallback.
