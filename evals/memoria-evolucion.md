@@ -2277,3 +2277,6 @@ index bf9514a..b738c96 100644
              else:
 +                permitidas = {h["function"]["name"] for h in estado.get("herra
 ```
+
+## 2026-12-25 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
