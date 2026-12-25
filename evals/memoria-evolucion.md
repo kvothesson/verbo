@@ -2255,3 +2255,25 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-24 · SIN CUPO PARA MUTAR
 - **Intento:** exit 1: ERROR: todos los modelos de la cadena agotaron su límite de tasa y el próximo cupo tarda 37 min. Esperá o agregá otro proveedor con --fallback.
+
+## 2026-12-25 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -561,8 +561,17 @@
+             detalle = args.get("comando") or args.get("ruta") or args.get("texto") or ""
+             print(f"  → {tc.function.name}: {detalle}")
+-            permitidas = {h["function"]["name"] for h in estado.get("herramientas", HERRAMIENTAS)}
+-            if tc.function.name in permitidas:
+-                resultado = ejecutar_herramienta(tc.function.name, args, auto)
++            # Detectar bucle: evitar repetir la misma herramienta con los mismos argumentos
++            call_id = (tc.function.name, json.dumps(args, sort_keys=True))
++            if estado.get("ultimo_call") == call_id:
++                print("  [advertencia] Llamada repetida detectada, se omite para evitar bucle.")
++                resultado = "ERROR: llamada repetida"
+             else:
++                permitidas = {h["function"]["name"] for h in estado.get("herra
+```
