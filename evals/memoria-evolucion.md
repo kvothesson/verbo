@@ -2286,3 +2286,31 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-25 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-26 · SIN CUPO PARA MUTAR
+- **Intento:** exit 1: ERROR: todos los modelos de la cadena agotaron su límite de tasa y el próximo cupo tarda 599 min. Esperá o agregá otro proveedor con --fallback.
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -555,4 +555,18 @@
+         })
+         for tc in msg.tool_calls:
++            # (detección de bucle removida)
++            # con los mismos argumentos consecutivamente, se aborta para evitar loops.
++            if not hasattr(turno, "_ultimo_tool"):
++                turno._ultimo_tool = None
++            args_str = json.dumps(args if 'args' in locals() else {}, sort_keys=True)
++            clave_actual = (tc.function.name, args_str)
++            if turno._ultimo_tool == clave_actual:
++                print("  [detected repeated tool call, aborting to prevent infinite loop]")
++                return
++            turno._ultimo_tool = clave_actual
++            
++            # Continuar con la ejecución normal de la herramienta
++            
++            # (el resto del código permanece igual)
+             try:
+                 args = json.loads(tc.function.a
+```
