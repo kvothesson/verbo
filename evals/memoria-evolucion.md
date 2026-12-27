@@ -2318,3 +2318,6 @@ index bf9514a..b738c96 100644
 ## 2026-12-27 · REPETIDA
 - **Intento:** Se mejoró `ejecutar_herramienta` para que la herramienta **escribir** detecte contenido idéntico y d [solo toca zonas ya agotadas (ejecutar_herramienta)]
 - **Zonas:** ejecutar_herramienta
+
+## 2026-12-27 · FALLÓ EL MUTADOR
+- **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
