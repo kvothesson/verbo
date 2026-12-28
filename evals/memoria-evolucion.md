@@ -2327,3 +2327,18 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-27 · FALLÓ EL MUTADOR
 - **Intento:** exit 1: ERROR: ningún modelo de la cadena está disponible (sin key o rechazado por el proveedor; ver arriba).
+
+## 2026-12-28 · SIN CUPO PARA MUTAR
+- **Intento:** exit 1: ERROR: todos los modelos de la cadena agotaron su límite de tasa y el próximo cupo tarda 726 min. Esperá o agregá otro proveedor con --fallback.
+- **Zonas:** turno
+- **Diff:**
+```diff
+--- a/verbo.py
++++ b/verbo.py
+@@ -509,4 +509,5 @@
+     """Un pedido del usuario: itera hasta que el modelo deja de pedir herramientas."""
+     cierre_pendiente = bool(GENOMA["cierre"])
++    ultima_llamada = None
+     for _ in range(MAX_TURNOS):
+         if LIMITE and time.time() > LIMITE:
+```
