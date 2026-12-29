@@ -2354,3 +2354,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-29 · REPETIDA
 - **Intento:** Esto ataca la causa general de las fallas observadas (el agente repitiendo `escribir`/`leer` con los [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-29 · REPETIDA
+- **Intento:** He agregado detección de bucles en la función `turno`: ahora se guarda un historial de llamadas a he [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
