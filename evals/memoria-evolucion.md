@@ -2346,3 +2346,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-29 · REPETIDA
 - **Intento:** Esto ataca la causa general de las fallas observadas (el agente repitiendo `escribir`/`leer` con los [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-29 · REPETIDA
+- **Intento:** Ahora entiendo el código. El problema principal es que el modelo repite la misma tool call (mismo no [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
