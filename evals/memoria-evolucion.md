@@ -2342,3 +2342,7 @@ index bf9514a..b738c96 100644
      for _ in range(MAX_TURNOS):
          if LIMITE and time.time() > LIMITE:
 ```
+
+## 2026-12-29 · REPETIDA
+- **Intento:** Esto ataca la causa general de las fallas observadas (el agente repitiendo `escribir`/`leer` con los [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
