@@ -2369,3 +2369,7 @@ index bf9514a..b738c96 100644
 
 ## 2026-12-30 · SIN MUTACIÓN
 - **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente]
+
+## 2026-12-30 · REPETIDA
+- **Intento:** [groq/openai/gpt-oss-20b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
