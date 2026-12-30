@@ -2362,3 +2362,7 @@ index bf9514a..b738c96 100644
 ## 2026-12-30 · REPETIDA
 - **Intento:** Hay un bug: `detalle` se usa en la línea 567 antes de definirse en la 577. Lo corrijo: [solo toca zonas ya agotadas (turno)]
 - **Zonas:** turno
+
+## 2026-12-30 · REPETIDA
+- **Intento:** [groq/qwen/qwen3.8-27b rechazó la llamada (413); probando el siguiente] [solo toca zonas ya agotadas (turno)]
+- **Zonas:** turno
